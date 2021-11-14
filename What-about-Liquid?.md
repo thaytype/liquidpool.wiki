@@ -1,0 +1,1 @@
+Liquid is just a BEP20 token, with no extra code, no tricks. Community driven token with the support of a team. 
